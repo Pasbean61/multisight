@@ -1,0 +1,22 @@
+{
+  "id": "musk",
+  "order": 1,
+  "seat": 3,
+  "name": "Elon Musk",
+  "sub": "1971 — · Tesla, SpaceX",
+  "live": true,
+  "asOf": "2026-12-10",
+  "tag": "回到物理，把难题拆成工程",
+  "intro": "从第一性原理出发，问清楚什么才是真正的限制。",
+  "asks": [
+    "我想辞职创业，但怕失败",
+    "怎样最快学会一个陌生领域？",
+    "我的项目没人看好，还要坚持吗？",
+    "怎么判断一件事值不值得做？"
+  ],
+  "color": {
+    "light": "#3f6fe0",
+    "dark": "#7ea2ff"
+  },
+  "glyph": "<ellipse cx=\"12\" cy=\"12\" rx=\"9.2\" ry=\"4\" transform=\"rotate(-32 12 12)\"/><circle cx=\"12\" cy=\"12\" r=\"2.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"19.2\" cy=\"6.6\" r=\"1.2\" fill=\"currentColor\" stroke=\"none\"/>"
+}
